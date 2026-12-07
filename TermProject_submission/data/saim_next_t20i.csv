@@ -1,0 +1,4 @@
+date,opposition,ground,home_away,batting,batting_position,format_avg_before,last5_avg_runs,prev_innings_runs,bat_first_avg_before,bat_second_avg_before,sr_before,balls_per_inn_before,fours_per_inn_before,sixes_per_inn_before
+12/2/2026,New Zealand,Gaddafi Stadium,Home,First,5,21.71,15.8,6,23.2,20.11,139.73,14.77,2.13,0.97
+12/2/2026,New Zealand,Gaddafi Stadium,Home,First,5,21.71,15.8,,23.2,10,120.67,14.77,2.13,0.97
+12/2/2026,New Zealand,Gaddafi Stadium,Home,First,,,,,,50.12,180.78,,,

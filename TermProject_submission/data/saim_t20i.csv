@@ -1,0 +1,61 @@
+date,opposition,ground,home_away,batting,batting_position,format_avg_before,last5_avg_runs,prev_innings_runs,bat_first_avg_before,bat_second_avg_before,sr_before,balls_per_inn_before,fours_per_inn_before,sixes_per_inn_before,runs,run_class
+2023-04-15,New Zealand,Gaddafi Stadium,Home,First,4,47.0,47.0,47,47.0,47.0,167.86,28.0,6.0,2.0,0,Low
+2023-04-17,New Zealand,Gaddafi Stadium,Home,Second,4,23.5,23.5,0,23.5,23.5,151.61,15.5,3.0,1.0,10,Low
+2023-04-24,New Zealand,Rawalpindi Cricket Stadium,Home,First,4,19.0,19.0,10,23.5,10.0,139.02,13.67,2.33,0.67,0,Low
+2024-01-12,New Zealand,Eden Park,Away,Second,1,14.25,14.25,33,15.67,10.0,132.56,10.75,1.75,0.5,27,Medium
+2024-01-14,New Zealand,Seddon Park,Away,Second,1,16.8,16.8,27,15.67,18.5,164.71,10.2,1.8,1.0,1,Low
+2024-01-17,New Zealand,University Oval,Away,Second,1,14.17,7.6,1,15.67,12.67,157.41,9.0,1.5,0.83,10,Low
+2024-01-19,New Zealand,Hagley Oval,Away,First,1,13.57,9.6,10,15.67,12.0,141.79,9.57,1.57,0.71,1,Low
+2024-04-20,New Zealand,Rawalpindi Cricket Stadium,Home,Second,1,12.0,7.8,1,12.0,12.0,131.51,9.12,1.38,0.62,4,Low
+2024-04-21,New Zealand,Rawalpindi Cricket Stadium,Home,First,1,11.11,8.6,4,12.0,10.4,133.33,8.33,1.33,0.56,32,Medium
+2024-04-25,New Zealand,Gaddafi Stadium,Home,Second,1,13.2,9.6,32,16.0,10.4,136.08,9.7,1.7,0.6,20,Medium
+2024-04-27,New Zealand,Gaddafi Stadium,Home,First,1,13.82,13.4,20,16.0,12.0,135.71,10.18,1.73,0.64,1,Low
+2024-05-10,Ireland,Castle Avenue,Away,First,1,12.75,11.6,1,13.5,12.0,130.77,9.75,1.58,0.58,45,High
+2024-05-12,Ireland,Castle Avenue,Away,Second,1,15.23,20.4,45,18.0,12.0,135.62,11.23,1.77,0.77,6,Low
+2024-05-14,Ireland,Castle Avenue,Away,Second,1,14.57,20.8,6,18.0,11.14,136.91,10.64,1.64,0.79,14,Low
+2024-05-25,England,Edgbaston,Away,Second,2,14.53,17.2,14,18.0,11.5,136.25,10.67,1.73,0.73,2,Low
+2024-06-11,Canada,Nassau County International Cricket Stadium,Away,Second,2,13.75,13.6,2,18.0,10.44,131.74,10.44,1.62,0.69,6,Low
+2024-06-16,Ireland,Central Broward Regional Park Stadium Turf Ground,Away,Second,2,13.29,14.6,6,18.0,10.0,126.26,10.53,1.53,0.65,17,Medium
+2024-12-01,Zimbabwe,Queens Sports Club,Away,First,2,13.5,9.0,31,18.0,10.64,123.98,10.89,1.56,0.67,24,Medium
+2024-12-03,Zimbabwe,Queens Sports Club,Away,Second,2,14.05,12.6,24,18.75,10.64,124.77,11.26,1.58,0.68,36,Medium
+2024-12-10,South Africa,Kingsmead,Away,Second,3,15.95,17.0,36,18.75,13.91,130.6,11.6,1.8,0.7,31,Medium
+2024-12-13,South Africa,SuperSport Park,Away,First,2,16.7,22.8,31,18.75,15.33,135.22,11.76,2.05,0.67,98,High
+2025-05-28,Bangladesh,Gaddafi Stadium,Home,First,2,21.6,41.2,27,31.0,15.33,142.11,13.82,2.45,0.86,0,Low
+2025-05-30,Bangladesh,Gaddafi Stadium,Home,First,2,20.57,37.8,0,27.56,15.33,141.64,13.26,2.35,0.83,4,Low
+2025-06-01,Bangladesh,Gaddafi Stadium,Home,Second,2,19.82,33.8,4,25.2,15.33,141.1,12.88,2.25,0.79,45,High
+2025-07-20,Bangladesh,Shere Bangla National Stadium,Away,First,2,20.91,35.6,45,25.2,17.62,142.31,13.52,2.24,0.92,6,Low
+2025-07-22,Bangladesh,Shere Bangla National Stadium,Away,Second,2,20.29,30.6,6,23.45,17.62,142.4,13.15,2.19,0.88,1,Low
+2025-07-24,Bangladesh,Shere Bangla National Stadium,Away,First,2,19.52,11.2,1,23.45,16.43,141.04,12.81,2.11,0.85,21,Medium
+2025-07-31,West Indies,Central Broward Regional Park Stadium Turf Ground,Away,First,2,19.58,15.4,21,23.25,16.43,141.0,12.89,2.11,0.86,57,High
+2025-08-02,West Indies,Central Broward Regional Park Stadium Turf Ground,Away,First,1,20.96,26.0,57,25.85,16.43,141.85,13.76,2.21,0.9,7,Low
+2025-08-03,West Indies,Central Broward Regional Park Stadium Turf Ground,Away,First,2,20.46,18.4,7,24.5,16.43,140.44,13.6,2.17,0.87,66,High
+2025-08-30,United Arab Emirates,Sharjah Cricket Stadium,Away,First,2,22.03,30.4,0,27.27,16.43,139.82,14.74,2.23,0.9,69,High
+2025-09-04,United Arab Emirates,Sharjah Cricket Stadium,Away,First,2,23.6,44.0,69,29.88,16.43,143.03,15.47,2.38,1.0,11,Low
+2025-09-12,Oman,Dubai International Cricket Stadium,Away,First,2,23.19,42.0,11,28.76,16.43,142.38,15.3,2.3,1.0,0,Low
+2025-09-14,India,Dubai International Cricket Stadium,Away,First,1,22.47,30.6,0,27.17,16.43,142.09,14.88,2.24,0.97,0,Low
+2025-09-17,United Arab Emirates,Dubai International Cricket Stadium,Away,First,2,21.79,29.2,0,25.74,16.43,141.81,14.49,2.17,0.94,0,Low
+2025-09-21,India,Dubai International Cricket Stadium,Away,First,3,21.15,16.0,0,24.45,16.43,141.26,14.14,2.11,0.92,21,Medium
+2025-09-23,Sri Lanka,Zayed Cricket Stadium,Away,Second,3,21.14,6.4,21,24.29,16.43,140.68,14.22,2.08,0.92,2,Low
+2025-09-25,Bangladesh,Dubai International Cricket Stadium,Away,First,3,20.61,4.6,2,24.29,15.47,140.26,13.92,2.03,0.89,0,Low
+2025-09-28,India,Dubai International Cricket Stadium,Away,First,3,20.05,4.6,0,23.18,15.47,139.47,13.64,1.97,0.87,14,Low
+2025-10-28,South Africa,Rawalpindi Cricket Stadium,Home,Second,2,19.89,7.4,14,22.78,15.47,139.23,13.57,1.98,0.85,37,Medium
+2025-10-31,South Africa,Gaddafi Stadium,Home,Second,2,20.33,14.8,37,22.78,16.81,138.88,13.93,1.95,0.93,71,High
+2025-11-01,South Africa,Gaddafi Stadium,Home,Second,2,22.15,24.8,71,22.78,21.25,141.87,14.5,2.05,1.02,0,Low
+2025-11-18,Zimbabwe,Rawalpindi Cricket Stadium,Home,Second,2,21.6,24.4,33,22.78,20.0,140.49,14.3,2.0,1.0,22,Medium
+2025-11-22,Sri Lanka,Rawalpindi Cricket Stadium,Home,Second,2,21.61,28.8,22,22.78,20.11,138.22,14.57,1.98,1.0,20,Medium
+2025-11-23,Zimbabwe,Rawalpindi Cricket Stadium,Home,First,2,21.57,30.0,20,22.78,20.11,137.48,14.64,2.02,0.98,13,Low
+2025-11-27,Sri Lanka,Rawalpindi Cricket Stadium,Home,Second,2,21.37,25.2,13,22.38,20.11,137.78,14.5,1.98,1.0,27,Medium
+2025-11-29,Sri Lanka,Rawalpindi Cricket Stadium,Home,Second,2,21.5,16.4,27,22.38,20.45,138.1,14.57,2.02,1.0,36,Medium
+2026-01-07,Sri Lanka,Rangiri Dambulla International Stadium,Away,Second,2,21.82,23.6,36,22.38,21.19,136.77,14.96,2.1,0.98,24,Medium
+2026-01-11,Sri Lanka,Rangiri Dambulla International Stadium,Away,Second,2,21.87,24.0,24,22.38,21.32,136.68,15.02,2.12,0.98,6,Low
+2026-01-29,Australia,Gaddafi Stadium,Home,First,2,21.53,21.2,6,22.38,20.65,136.57,14.82,2.1,0.96,40,High
+2026-01-31,Australia,Gaddafi Stadium,Home,First,2,21.92,26.6,40,23.08,20.65,137.88,14.96,2.12,0.98,23,Medium
+2026-02-01,Australia,Gaddafi Stadium,Home,First,2,21.94,25.8,23,23.08,20.65,138.89,14.88,2.15,0.96,56,High
+2026-02-07,Netherlands,Sinhalese Sports Club Ground,Away,Second,2,22.62,29.8,56,24.3,20.65,139.46,15.3,2.23,0.98,24,Medium
+2026-02-10,United States of America,Sinhalese Sports Club Ground,Away,First,1,22.65,29.8,24,24.3,20.79,140.17,15.26,2.26,0.98,19,Medium
+2026-02-15,India,R Premadasa Stadium,Away,Second,2,22.58,32.4,19,24.11,20.79,139.6,15.29,2.24,1.0,6,Low
+2026-02-18,Namibia,Sinhalese Sports Club Ground,Away,First,2,22.26,25.6,6,24.11,20.2,139.98,15.05,2.2,1.0,14,Low
+2026-02-24,England,Pallekele International Cricket Stadium,Away,First,2,22.11,23.8,14,23.76,20.2,139.65,15.0,2.19,0.98,7,Low
+2026-10-01,Bangladesh,Korogi Sports Park,Away,Second,4,21.84,14.0,0,23.2,20.2,139.33,14.86,2.17,0.97,21,Medium
+2026-10-03,India,Korogi Sports Park,Away,Second,5,21.82,13.4,21,23.2,20.23,139.82,14.81,2.15,0.98,29,Medium
+2026-10-09,Sri Lanka,Rawalpindi Cricket Stadium,Home,Second,5,21.95,15.4,29,23.2,20.56,139.62,14.93,2.15,0.98,8,Low
